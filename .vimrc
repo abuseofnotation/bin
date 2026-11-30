@@ -134,7 +134,7 @@ nnoremap <leader>i wbi*<esc>ea*<esc>
 nnoremap <leader>b wbi**<esc>ea**<esc>
 
 nnoremap <leader>t diWi$<esc>pa$<esc>
-nnoremap <leader>v da"i<span="voice-"><esc>pi</span><esc>/voice-<CR>wa
+nnoremap <leader>v }i</p><CR><esc>kkO<p="voice-"><esc>hi
 
 
 "
@@ -172,14 +172,12 @@ nnoremap <leader>m <esc>:tabe %:p:h/notes.md<CR>
 nnoremap <leader>p "+p
 
 "Text to speech
-vmap <leader>s :'<,'> w ! say & <CR><CR>
-nmap <leader>d V<leader>s
+vmap <leader>s !say & <CR><CR>
+nmap <leader>d V :w !say & <CR><CR>
 nmap <leader>o :! kill `pgrep say` & <CR><CR>
 
 "Exec the command in register c
 nnoremap <leader>c q:"cp<CR>
-
-nnoremap <leader>v :tabe ~/bin/.vimrc<CR>
 
 
 "
@@ -269,3 +267,4 @@ au VimEnter * if !&diff | tab all | tabfirst | endif
 set rtp+=/opt/homebrew/opt/fzf
 
 set nomodeline
+
